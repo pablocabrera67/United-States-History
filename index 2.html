@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U.S. History for Middle Schoolers</title>
+  <style>
+    :root {
+      --primary: #1b365d;
+      --accent: #b22234;
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --text: #222222;
+      --muted: #555555;
+      --border: #dce1e7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 1.25rem 1.5rem;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .site-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    nav button {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    nav button:hover,
+    nav button.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Main Content Container */
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    .hero-banner {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 6px solid var(--primary);
+      border-radius: 8px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .hero-banner h1 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.85rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 1.15rem;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    }
+
+    .card h2,
+    .card h3 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+
+    .notice-box {
+      background-color: #fff8e6;
+      border: 1px solid #f0d58c;
+      border-left: 5px solid #d99b00;
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin-bottom: 1.5rem;
+    }
+
+    .error-msg {
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <p class="site-title">U.S. History for Middle Schoolers</p>
+      <nav>
+        <button class="nav-btn active" onclick="showPage('home', this)">Home</button>
+        <button class="nav-btn" onclick="showPage('unit1', this)">Unit 1: Worlds Collide</button>
+        <button class="nav-btn" onclick="showPage('unit2', this)">Unit 2</button>
+        <button class="nav-btn" onclick="showPage('about', this)">About</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+      <div class="hero-banner">
+        <h1>Welcome to the U.S. History Website by Pablo Cabrera!</h1>
+        <h2>Main Mission</h2>
+        <p>Have you ever felt it hard to find a good U.S. History Curriculum that gives good, rigorous instruction? This curriculum, made by a middle schooler for middle schoolers, is for you! This is free for all teachers, educators, and students.</p>
+      </div>
+
+      <h2>How to browse the curriculum?</h2>
+      <p>Each Lesson is broken down into 5 different parts for one school week, then another 4 parts for the Unit Review, before the test on the Friday of the second week of the Lesson.</p>
+
+      <div class="card">
+        <h3>Part 1: Key Vocabulary</h3>
+        <p>Each Lesson has its own key vocabulary to help students understand words that they might not know or are unclear about. As students read the background text, they can use their key vocabulary worksheet to help them understand each word in its context.</p>
+      </div>
+
+      <div class="card">
+        <h3>Part 2: Background Reading &amp; Reading Comprehension</h3>
+        <p>Each Lesson contains its background reading. This is essential for students to understand the important events. Especially when on paper, it allows students to practice annotating important details, such as dates, events, and people involved. At the end of the reading, there will be a few questions, perfect for an exit ticket at the end of class.</p>
+      </div>
+
+      <div class="card">
+        <h3>Part 3: Historical Thinking</h3>
+        <p>In Part 3, students will use their reading from Part 2 and do something as simple as finding facts in the reading to using those facts as clues to solve puzzles.</p>
+      </div>
+
+      <div class="card">
+        <h3>Part 4: Exit Ticket</h3>
+        <p>Each Lesson will come with an Exit Ticket, designed to help students use their reading while thinking outside of the box. The prompt might range from life-or-death situations in certain environments to answering a question based on their knowledge and the Part 2 reading.</p>
+      </div>
+
+      <div class="card">
+        <h3>Part 5: Quiz</h3>
+        <p>This is the end-of-lesson quiz, designed for students to show what they've learned. The test consists of 10 multiple-choice questions about the lesson.</p>
+      </div>
+
+      <div class="card">
+        <h3>Unit Review</h3>
+        <p>At the end of each unit, there will be review materials consisting of Vocabulary Review &amp; Lesson Review. At the end of the Review Unit, there will be three tests: a Unit Vocabulary Test, a Unit Test, and a Vocabulary mixed with the Unit Test. The tests will consist of 17 Multiple Choice Questions and 3 Open-ended questions.</p>
+      </div>
+    </section>
+
+       <!-- UNIT 1 PAGE -->
+    <section id="unit1" class="page">
+      <div class="hero-banner">
+        <h1>Welcome to the Unit 1 resources!</h1>
+        <p>Here you will find all of the Unit 1 resources. As this is still in development, I have gotten as far as Lessons 1.1 &amp; 1.2. I am hoping to get the rest of Unit 1 out by late January 2027! Thank you for your patience and cooperation!</p>
+      </div>
+
+      <h1>Lesson 1.1: First Footprints — Migration Routes and Early Indigenous Civilizations</h1>
+
+      <div class="card">
+        <h2>1.1 Part 1: Key Vocabulary</h2>
+        <p><a href="https://drive.google.com/file/d/19AMEtbKz6aJhb2V3Kpp2nn5MyhpcEYKg/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/19AMEtbKz6aJhb2V3Kpp2nn5MyhpcEYKg/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.1 Part 2: Background Reading &amp; Reading Comprehension</h2>
+        <p><a href="https://drive.google.com/file/d/11wkty03LI1p5Q4oLBgij77RyO8TI_Lxf/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/11wkty03LI1p5Q4oLBgij77RyO8TI_Lxf/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.1 Part 3: Historical Thinking &amp; Archaeological Events</h2>
+        <p><a href="https://drive.google.com/file/d/1djp9Z4MXwhtBUpoUOI86uBIMVFtblh5g/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1djp9Z4MXwhtBUpoUOI86uBIMVFtblh5g/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.1 Part 4: Exit Ticket</h2>
+        <p><a href="https://drive.google.com/file/d/1R9rrBX689g7vnI1XjnsFuWssBwQBIjQA/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1R9rrBX689g7vnI1XjnsFuWssBwQBIjQA/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.1 Part 5: Quiz (3 - Sentence Summary)</h2>
+        <p><a href="https://drive.google.com/file/d/115bX_sDIoEDuL7cFZ2thiUjNg3zOL-dh/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/115bX_sDIoEDuL7cFZ2thiUjNg3zOL-dh/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <h1>Lesson 1.2: Living With the Land — Native American Culture Regions of North America</h1>
+
+      <div class="card">
+        <h2>1.2 Part 1: Key Vocabulary</h2>
+        <p><a href="https://drive.google.com/file/d/1CRLS0jfX5Cm88AG3qg9-NFD1RDqpYJsh/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1CRLS0jfX5Cm88AG3qg9-NFD1RDqpYJsh/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.2 Part 2: Background Reading &amp; Reading Comprehension</h2>
+        <p><a href="https://drive.google.com/file/d/15Vqev8P3TAyrQf0h1wFyA_Nxc5CivbHH/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/15Vqev8P3TAyrQf0h1wFyA_Nxc5CivbHH/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.2 Part 3: Historical Thinking &amp; Artifact Analysis</h2>
+        <p><a href="https://drive.google.com/file/d/1MuiG6dvtPKDo9G3ndTds21v5GMnOzrvv/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1MuiG6dvtPKDo9G3ndTds21v5GMnOzrvv/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.2 Part 4: Exit Ticket (Perspective Writing)</h2>
+        <p><a href="https://drive.google.com/file/d/1N7BIGS8uGOn2K8YsWvYxPUzfw9CHDbyw/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1N7BIGS8uGOn2K8YsWvYxPUzfw9CHDbyw/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h2>1.2 Part 5: Quiz</h2>
+        <p><a href="https://drive.google.com/file/d/1s48HLtsaSymapksEH4BEPoEl4LYkcLxO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Google Drive</a></p>
+        <iframe src="https://drive.google.com/file/d/1s48HLtsaSymapksEH4BEPoEl4LYkcLxO/view?usp=drivesdk" width="100%" height="500" loading="lazy"></iframe>
+      </div>
+    </section>
+
+
+    <!-- UNIT 2 PLACEHOLDER -->
+    <section id="unit2" class="page">
+      <div class="hero-banner">
+        <h1>Unit 2</h1>
+        <p>Unit 2 resources are coming soon! Check back after Unit 1 is completed.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT PLACEHOLDER -->
+    <section id="about" class="page">
+      <div class="hero-banner">
+        <h1>About This Curriculum</h1>
+        <p>Created by Pablo Cabrera — a free, rigorous U.S. History curriculum made by a middle schooler for middle schoolers, teachers, and educators.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    U.S. History for Middle Schoolers &bull; Created by Pablo Cabrera
+  </footer>
+
+  <script>
+    function showPage(pageId, clickedButton) {
+      document.querySelectorAll('.page').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('active');
+      });
+
+      document.getElementById(pageId).classList.add('active');
+      if (clickedButton) {
+        clickedButton.classList.add('active');
+      }
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+</body>
+</html>
